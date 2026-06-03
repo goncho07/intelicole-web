@@ -58,14 +58,6 @@ export function Product({ setView }: { setView: (view: 'home' | 'search' | 'regi
         </button>
 
         <div className="text-center max-w-3xl mx-auto mb-20">
-          <motion.div 
-             initial={{ opacity: 0, y: 20 }}
-             animate={{ opacity: 1, y: 0 }}
-             className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-brand/10 text-brand dark:text-brand-light text-sm font-bold mb-6 shadow-sm"
-          >
-            <Stars size={20} variant="BoldDuotone" />
-            <span>El Ecosistema Completo</span>
-          </motion.div>
           <motion.h1 
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -73,7 +65,7 @@ export function Product({ setView }: { setView: (view: 'home' | 'search' | 'regi
             className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-[#202741] dark:text-white leading-[1.1] mb-6"
           >
             Magia en el software,<br/>
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-500 to-cyan-500">poder en el hardware.</span>
+            <span className="text-purple-500 dark:text-cyan-400">poder en el hardware.</span>
           </motion.h1>
           <motion.p 
             initial={{ opacity: 0, y: 20 }}
@@ -93,9 +85,9 @@ export function Product({ setView }: { setView: (view: 'home' | 'search' | 'regi
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: idx * 0.1 }}
-              className={`p-8 rounded-[2.5rem] border hover:shadow-xl transition-all duration-300 group ${feature.bgBase}`}
+              className={`p-8 rounded-[2.5rem] border transition-all duration-300 group ${feature.bgBase}`}
             >
-              <div className={`w-16 h-16 rounded-3xl flex items-center justify-center mb-6 shadow-sm group-hover:scale-110 group-hover:rotate-6 transition-transform duration-300 ${feature.colors}`}>
+              <div className={`w-16 h-16 rounded-3xl flex items-center justify-center mb-6 group-hover:scale-110 group-hover:rotate-6 transition-transform duration-300 ${feature.colors}`}>
                 {feature.icon}
               </div>
               <h3 className="text-2xl font-bold text-[#202741] dark:text-white mb-3">{feature.title}</h3>
@@ -109,10 +101,10 @@ export function Product({ setView }: { setView: (view: 'home' | 'search' | 'regi
             initial={{ opacity: 0, scale: 0.95 }}
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
-            className="rounded-[2.5rem] overflow-hidden relative min-h-[300px] shadow-xl group border border-slate-200 dark:border-slate-700/50"
+            className="rounded-[2.5rem] overflow-hidden relative min-h-[300px] group border border-slate-200 dark:border-slate-700/50"
           >
              <img 
-              src="https://img.freepik.com/foto-gratis/maestro-ayudando-al-alumno-escuela_23-2148888746.jpg?w=800" 
+              src="https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&w=2000&auto=format&fit=crop" 
               alt="Educación interactiva"
               className="w-full h-full object-cover absolute inset-0 group-hover:scale-105 transition-transform duration-500"
             />

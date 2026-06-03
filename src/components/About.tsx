@@ -25,12 +25,8 @@ export function About({ setView }: { setView: (view: 'home' | 'search' | 'regist
             animate={{ opacity: 1, y: 0 }}
             className="space-y-6"
           >
-            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-brand/10 text-brand dark:text-brand-light text-sm font-bold shadow-sm">
-              <Stars size={20} variant="BoldDuotone" />
-              <span>Nuestra Esencia</span>
-            </div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-[#202741] dark:text-white leading-[1.1] mb-6">
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand to-sky-500">Tecnología</span> gentil para colegios geniales.
+              <span className="text-brand dark:text-sky-400">Tecnología</span> gentil para colegios geniales.
             </h1>
             <p className="text-lg md:text-xl text-slate-600 dark:text-slate-300 leading-relaxed font-medium">
                Somos peruanos transformando la educación. Creamos herramientas tecnológicas súper robustas pero increíblemente fáciles de usar.
@@ -56,16 +52,16 @@ export function About({ setView }: { setView: (view: 'home' | 'search' | 'regist
           >
             <div className="absolute inset-0 bg-gradient-to-tr from-brand/20 to-sky-500/20 rounded-[3rem] transform rotate-3 scale-105 z-0 blur-xl"></div>
             <img 
-              src="https://img.freepik.com/foto-gratis/ninos-felices-aula_23-2148888748.jpg?w=800" 
+              src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=2071&auto=format&fit=crop" 
               alt="Estudiantes felices"
-              className="relative z-10 w-full object-cover rounded-[3rem] shadow-2xl border-4 border-white dark:border-slate-800 aspect-[4/3]"
+              className="relative z-10 w-full object-cover rounded-[3rem] border-4 border-white dark:border-slate-800 aspect-[4/3]"
             />
             
             <motion.div 
               initial={{ y: 20, opacity: 0 }}
               animate={{ y: 0, opacity: 1 }}
               transition={{ delay: 0.4 }}
-              className="absolute -bottom-8 -left-8 bg-white dark:bg-slate-800 p-5 rounded-3xl shadow-xl z-20 border border-slate-100 dark:border-slate-700 flex items-center gap-4"
+              className="absolute -bottom-8 -left-8 bg-white dark:bg-slate-800 p-5 rounded-3xl z-20 border border-slate-100 dark:border-slate-700 flex items-center gap-4"
             >
                <div className="bg-emerald-100 text-emerald-600 p-3 rounded-2xl">
                  <HeartAngle size={28} variant="BoldDuotone" />
@@ -83,9 +79,9 @@ export function About({ setView }: { setView: (view: 'home' | 'search' | 'regist
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="group bg-gradient-to-br from-indigo-50 to-purple-50 dark:from-slate-800/80 dark:to-slate-800 p-10 rounded-[2.5rem] border border-indigo-100 dark:border-slate-700/50 hover:shadow-xl transition-all"
+            className="group bg-gradient-to-br from-indigo-50 to-purple-50 dark:from-slate-800/80 dark:to-slate-800 p-10 rounded-[2.5rem] border border-indigo-100 dark:border-slate-700/50 transition-all"
           >
-            <div className="bg-indigo-500 text-white w-16 h-16 rounded-3xl flex items-center justify-center mb-8 shadow-lg group-hover:scale-110 group-hover:rotate-12 transition-transform duration-300">
+            <div className="bg-indigo-500 text-white w-16 h-16 rounded-3xl flex items-center justify-center mb-8 group-hover:scale-110 group-hover:rotate-12 transition-transform duration-300">
               <Rocket size={32} variant="BoldDuotone" />
             </div>
             <h2 className="text-3xl font-extrabold text-[#202741] dark:text-white mb-4">Nuestra Misión</h2>
@@ -99,9 +95,9 @@ export function About({ setView }: { setView: (view: 'home' | 'search' | 'regist
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.1 }}
-            className="group bg-gradient-to-br from-sky-50 to-teal-50 dark:from-slate-800/80 dark:to-slate-800 p-10 rounded-[2.5rem] border border-sky-100 dark:border-slate-700/50 hover:shadow-xl transition-all"
+            className="group bg-gradient-to-br from-sky-50 to-teal-50 dark:from-slate-800/80 dark:to-slate-800 p-10 rounded-[2.5rem] border border-sky-100 dark:border-slate-700/50 transition-all"
           >
-            <div className="bg-sky-500 text-white w-16 h-16 rounded-3xl flex items-center justify-center mb-8 shadow-lg group-hover:scale-110 group-hover:-rotate-12 transition-transform duration-300">
+            <div className="bg-sky-500 text-white w-16 h-16 rounded-3xl flex items-center justify-center mb-8 group-hover:scale-110 group-hover:-rotate-12 transition-transform duration-300">
               <ShieldCheck size={32} variant="BoldDuotone" />
             </div>
             <h2 className="text-3xl font-extrabold text-[#202741] dark:text-white mb-4">Nuestra Visión</h2>
