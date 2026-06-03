@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: Intelicole 1.5",
+  "description": "Sistema SaaS de gestión educativa y escolar. Conecta colegios, docentes y padres mediante Web, App Móvil y WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

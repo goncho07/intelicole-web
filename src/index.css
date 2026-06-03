@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Poppins", sans-serif;
+  --color-brand: #0044CC; /* Vivid Blue */
+  --color-brand-dark: #002299;
+  --color-brand-light: #3366FF;
+  --color-accent: #FFC107; /* School Yellow */
+  --color-accent-dark: #FF9800; /* School Orange */
+  --color-accent-red: #F44336; /* School Red */
+  --color-surface: #F8FAFC;
+  --color-text-gray: #334155;
+}
+
+@layer utilities {
+  .animate-marquee {
+    animation: marquee 30s linear infinite;
+  }
+  @keyframes marquee {
+    0% { transform: translateX(0%); }
+    100% { transform: translateX(-50%); }
+  }
+
+  .bg-dot-grid {
+    background-image: radial-gradient(rgba(15, 76, 129, 0.15) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+}
+
